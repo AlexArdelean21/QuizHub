@@ -25,11 +25,13 @@ Students practise with timed simulations that follow the real exam's rules, revi
 - **Per-exam access control**: give a student access to an exam, optionally with an expiry date, or open an exam to the whole organisation.
 - **Question editor** with images, multiple correct answers and answer variants that are shuffled on every attempt.
 - **Document AI import**: upload a PDF or DOCX, choose a precision level, and Claude extracts the multiple-choice questions. Usage is billed in credits that renew monthly.
+- **Bulk import** of existing question banks from Excel (.xlsx), JSON or plain text.
 - **Student analytics** per exam, with an opt-in to share statistics between admins of the same organisation.
 
 **Platform**
 
 - Plan tiers with limits on users, exams and import credits, enforced in the database.
+- Email and Google sign-in, light and dark theme, installable as a PWA.
 - GDPR: versioned legal documents, recorded consent, re-consent when a document changes, cookie consent that gates analytics, and self-service account deletion.
 
 | | |
